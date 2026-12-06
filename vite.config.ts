@@ -9,11 +9,5 @@ export default defineConfig({
     outDir: 'build',
     emptyOutDir: true, // also necessary
   },
-  plugins: [
-    react({
-      babel: {
-        plugins: [['babel-plugin-react-compiler']],
-      },
-    }),
-  ],
-})
+  plugins: [react()],
+});

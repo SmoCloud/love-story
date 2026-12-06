@@ -70,22 +70,22 @@ function App() {
 	];
 
 	const videosJune24: Slide[] = [
-		{ id: 1, url: './videos/2024/06/03/IMG_0587.MOV', caption: 'Our First Time Cooking Breakfast Together', date: '2024-06-03' },
-		{ id: 2, url: './videos/2024/06/22/IMG_0859.MOV', caption: 'Our First Time At The Scenic Overlook', date: '2024-06-22' },
-		{ id: 3, url: './videos/2024/06/23/IMG_0863.MOV', caption: 'Our First Time At Bluestone Lake', date: '2024-06-23' },
-		{ id: 4, url: './videos/2024/06/29/IMG_0929.MOV', caption: 'Our First Time At Pinnacle Rock', date: '2024-06-29' },
+		{ id: 1, url: './videos/2024/06/03/IMG_0587.mp4', caption: 'Our First Time Cooking Breakfast Together', date: '2024-06-03' },
+		{ id: 2, url: './videos/2024/06/22/IMG_0859.mp4', caption: 'Our First Time At The Scenic Overlook', date: '2024-06-22' },
+		{ id: 3, url: './videos/2024/06/23/IMG_0863.mp4', caption: 'Our First Time At Bluestone Lake', date: '2024-06-23' },
+		{ id: 4, url: './videos/2024/06/29/IMG_0929.mp4', caption: 'Our First Time At Pinnacle Rock', date: '2024-06-29' },
 	];
 
 	const videosAugust24: Slide = { 
 		id: 1, 
-		url: './videos/2024/08/25/IMG_1253.MOV', 
+		url: './videos/2024/08/25/IMG_1253.mp4', 
 		caption: 'A Beautiful Voice is Heard',
 		date: '2024-08-25'
 	};
 
 	const videosOctober24: Slide[] = [
-		{ id: 1, url: './videos/2024/10/27/IMG_3761.MOV', caption: 'Our Family Gains a New Member', date: '2024-10-27' },
-		{ id: 2, url: './videos/2024/10/30/IMG_1385.MOV', caption: 'The New Siblings Adjust', date: '2024-10-30' },
+		{ id: 1, url: './videos/2024/10/27/IMG_3761.mp4', caption: 'Our Family Gains a New Member', date: '2024-10-27' },
+		{ id: 2, url: './videos/2024/10/30/IMG_1385.mp4', caption: 'The New Siblings Adjust', date: '2024-10-30' },
 	];
 
 	const imagesApril25: Slide[] = [
@@ -189,21 +189,21 @@ const imagesDecember25: Slide[] = [
 
 const videosMarch25: Slide = {
   id: 1,
-  url: "./videos/2025/03/12/IMG_1480.MOV",
+  url: "./videos/2025/03/12/IMG_1480.mp4",
   caption: "Our Kitty's First Trip to the Vet",
   date: "March 12, 2025"
 };
 
 const videosJune25: Slide = {
   id: 1,
-  url: "./videos/2025/06/04/IMG_1667.MOV",
+  url: "./videos/2025/06/04/IMG_1667.mp4",
   caption: "Our Promise is Sealed in Stone",
   date: "June 4, 2025"
 };
 
 const videosFebruary26: Slide = {
 	id: 1,
-	url: "./videos/2026/02/14/IMG_2015.mov",
+	url: "./videos/2026/02/14/IMG_2015.mp4",
 	caption: "An Adorable Valentine's Day With Slimes",
 	date: "February 14, 2026"
 };
