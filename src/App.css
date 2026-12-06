@@ -147,3 +147,33 @@
 .slide-image-alt {
   border: 8px solid #f4e7c9;
 }
+
+.yt-lite.slide-image, .yt-lite.slide-image-alt {
+  overflow: hidden;
+}
+
+.video-embed {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.video-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0.75rem 0;
+  color: #d70a38;
+}
+
+.video-controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.video-error {
+  color: #a00022;
+}
